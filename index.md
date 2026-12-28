@@ -1,6 +1,6 @@
 # みことばの灯（Lamp）プライバシーポリシー / Privacy Policy
 
-最終更新日 / Last updated: 2026-12-20
+最終更新日 / Last updated: 2026-12-27
 
 対象 / Applies to: iOS 版・Android 版 / iOS and Android versions
 
@@ -57,7 +57,7 @@
 
 本アプリは広告を表示せず、利用状況の分析ツールも使いません。
 
-iOS 版では、開発者を応援するためのチップ（アプリ内課金）を受け付けています。支払いは Apple が処理し、開発者が利用者の支払い情報（カード番号など）を受け取ることはありません。
+開発者を応援するためのチップ（アプリ内課金）を受け付けています。支払いは iOS 版では Apple、Android 版では Google が処理し、開発者が利用者の支払い情報（カード番号など）を受け取ることはありません。
 
 ### 4. AI の返事の報告
 
@@ -75,7 +75,7 @@ AI の返事が不適切・誤り・危険だと感じた時に、返事の下�
 ### 5. 端末の権限
 
 - **iOS 版**：「今日のみことば」の通知をオンにした時だけ、通知の許可をお願いします。
-- **Android 版**：インターネットへの接続だけを使います。
+- **Android 版**：インターネットへの接続を使います。「今日のみことば」の通知をオンにした時だけ通知の許可をお願いし、端末を再起動した後も通知を続けるための権限を使います。
 
 ### 6. 年齢について
 
@@ -154,7 +154,7 @@ You can withdraw consent at any time in Settings. Then nothing is sent externall
 
 The app shows no ads and uses no analytics tools.
 
-On iOS, you can leave a tip to support the developer (in-app purchase). Payment is handled by Apple; the developer never receives your payment details (such as card numbers).
+You can leave a tip to support the developer (in-app purchase). Payment is handled by Apple on iOS and by Google on Android; the developer never receives your payment details (such as card numbers).
 
 ### 4. Reporting AI replies
 
@@ -172,7 +172,7 @@ Reports are used only to review replies and improve the app, and are stored in a
 ### 5. Device permissions
 
 - **iOS**: asks for notification permission only when you turn on "Verse of the Day" notifications.
-- **Android**: internet access only.
+- **Android**: internet access. Asks for notification permission only when you turn on "Verse of the Day" notifications, and uses a permission to keep those notifications after the device restarts.
 
 ### 6. Age
 
